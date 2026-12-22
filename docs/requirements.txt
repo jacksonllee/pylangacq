@@ -12,7 +12,7 @@ certifi==2026.10.18
     # via requests
 charset-normalizer==3.4.6
     # via requests
-docutils==0.22.4
+docutils==0.23.1
     # via sphinx
 furo==2025.12.19
     # via pylangacq (pyproject.toml)
